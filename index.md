@@ -7,27 +7,40 @@ title: Home
 
 ## About Me
 
-我是一个可直接上线的中英双语个人主页占位角色，目前以 **AI Researcher & Builder** 的身份进行研究、开发与技术写作。这个页面参考了典型学术主页的呈现方式，重点突出个人简介、研究方向、论文、项目与学术服务。
-
-I am a deployable bilingual placeholder profile for a Jekyll-based personal website. The page is designed for GitHub Pages and follows the tone of a clean academic homepage, making it easy to replace with real biography, publications, links, and images later.
-
-当前的文案、图片、链接、论文和项目均为演示占位信息，但结构已经尽量贴近真实可用的研究者主页，可直接作为初版上线。
+I am a deployable bilingual placeholder profile for a Jekyll-based personal website. I currently work on research and technical writing with collaborators such as [Prof. Emily Carter](https://example.com/emily-carter), [Prof. Daniel Foster](https://example.com/daniel-foster), and [Prof. Sophia Nguyen](https://example.com/sophia-nguyen). The page is designed for GitHub Pages and follows the tone of a clean academic homepage, making it easy to replace with real biography, publications, links, and images later.
 
 This first version uses realistic placeholder content so the site can go live immediately, while remaining simple to customize once real personal information is ready.
 
 ## Research Interests
 
-- **Computer Vision / 计算机视觉:** visual understanding, representation learning, image analysis
-- **Multimodal Learning / 多模态学习:** text-image alignment, retrieval, and structured knowledge integration
-- **Generative AI / 生成式人工智能:** controllable generation, creative tools, and human-centered systems
-- **Human-AI Interaction / 人机交互:** practical interfaces for research, learning, and productivity
+- **Computer Vision :** visual understanding, representation learning, image analysis
+- **Multimodal Learning :** text-image alignment, retrieval, and structured knowledge integration
+- **Generative AI :** controllable generation, creative tools, and human-centered systems
+- **Human-AI Interaction :** practical interfaces for research, learning, and productivity
 
 ## News
 
-- **[Jun. 2026]** Launched this bilingual placeholder academic homepage on GitHub Pages.
-- **[May. 2026]** Built a reusable structure for publications, projects, and service records.
-- **[Apr. 2026]** Finished a visual pass inspired by Minimal Light and research profile websites.
-- **[Mar. 2026]** Prepared placeholder assets, bilingual copy, and publication cards for future customization.
+<div class="news-scroll">
+  <ul>
+    <li><strong>[May. 2026]</strong> Two papers are accepted by ICML 2026.</li>
+    <li><strong>[Feb. 2026]</strong> One paper is accepted by International Journal of Computer Vision as the first author.</li>
+    <li><strong>[Dec. 2025]</strong> PhD Thesis received the Examiners' Commendation for Outstanding Thesis.</li>
+    <li><strong>[Nov. 2025]</strong> Two papers are accepted by AAAI 2026.</li>
+    <li><strong>[Oct. 2025]</strong> A survey is accepted by IEEE Transactions on Computational Biology and Bioinformatics.</li>
+    <li><strong>[Oct. 2025]</strong> One paper is accepted by Knowledge-Based System as the first author.</li>
+    <li><strong>[Oct. 2025]</strong> I will join Monash University as a Postdoctoral Research Fellow!</li>
+    <li><strong>[Aug. 2025]</strong> Two papers are accepted by IEEE Transactions on Geoscience and Remote Sensing.</li>
+    <li><strong>[Aug. 2025]</strong> One paper is accepted by IEEE Transactions on Multimedia.</li>
+    <li><strong>[Jun. 2025]</strong> One paper is accepted at ICCV 2025 as a co-first author.</li>
+    <li><strong>[May. 2025]</strong> One paper is accepted at SIGKDD 2025 as a co-first author.</li>
+    <li><strong>[Jan. 2025]</strong> One paper is accepted by IEEE Transactions on Geoscience and Remote Sensing.</li>
+    <li><strong>[Dec. 2024]</strong> One paper is accepted by AAAI 2025 as the first author.</li>
+    <li><strong>[Sep. 2024]</strong> One paper is accepted by NeurIPS 2024.</li>
+    <li><strong>[Jun. 2024]</strong> One paper is accepted by Briefings in Bioinformatics.</li>
+    <li><strong>[Feb. 2024]</strong> One paper is accepted by ISBI 2024 as the first author.</li>
+    <li><strong>[Aug. 2023]</strong> One paper is accepted by IEEE Transactions on Image Processing as the first author.</li>
+  </ul>
+</div>
 
 {% include publications.md %}
 {% include projects.md %}

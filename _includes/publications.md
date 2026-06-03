@@ -2,6 +2,10 @@
 
 * The following entries are placeholder-only and are intended to demonstrate the final homepage layout.
 
+<p class="section-link">
+  <a href="/publications/" class="view-all-link">[View All Publications]</a>
+</p>
+
 {% for item in site.data.publications %}
 <div class="entry">
   <div class="entry-thumb">
