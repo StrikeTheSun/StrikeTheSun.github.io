@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="560" viewBox="0 0 480 560">
+  <rect width="480" height="560" fill="#efe9de"/>
+  <rect x="36" y="36" width="408" height="488" rx="32" fill="#f8f5ef" stroke="#d4c9b8" stroke-width="2"/>
+  <circle cx="240" cy="204" r="92" fill="#ddd2c2"/>
+  <path d="M132 404c18-60 66-100 108-100s90 40 108 100" fill="#ddd2c2"/>
+  <text x="240" y="468" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#3a342c">Avatar</text>
+  <text x="240" y="500" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#736b61">Placeholder Portrait</text>
+</svg>

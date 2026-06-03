@@ -1,0 +1,31 @@
+title: "林北北 / Beibei Lin"
+position: "AI Researcher & Builder"
+affiliation: "Independent Research Portfolio / Placeholder Lab"
+email: "hello (at) example.com"
+
+keywords: "academic homepage, jekyll, github pages, bilingual portfolio"
+description: "A bilingual placeholder academic-style personal homepage built with Jekyll and Minimal Light."
+canonical: "https://example.github.io/"
+
+google_scholar: "https://scholar.google.com/"
+cv_link: "assets/files/curriculum_vitae.pdf"
+github_link: "https://github.com/example"
+linkedin: "https://www.linkedin.com/in/example/"
+twitter: "https://twitter.com/example"
+
+avatar: "./assets/img/avatar-placeholder.svg"
+favicon: "./assets/img/favicon.svg"
+favicon_dark: "./assets/img/favicon-dark.svg"
+
+enable_footnote: true
+auto_dark_mode: true
+font: "Serif"
+
+remote_theme: yaoyao-liu/minimal-light
+plugins:
+  - jekyll-remote-theme
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock

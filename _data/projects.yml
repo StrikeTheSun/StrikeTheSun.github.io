@@ -1,0 +1,11 @@
+- name: "Academic Homepage Starter"
+  image: "assets/img/project-1.svg"
+  period: "2026"
+  description: "A bilingual starter kit for building a research-style GitHub Pages homepage with editable sections and lightweight styling."
+  link: "https://github.com/example/homepage-starter"
+
+- name: "Research Notes Archive"
+  image: "assets/img/project-2.svg"
+  period: "2025"
+  description: "A placeholder project for collecting paper notes, experiments, and technical writing in one archive."
+  link: "https://github.com/example/research-notes"
