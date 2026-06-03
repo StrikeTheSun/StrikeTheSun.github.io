@@ -29,6 +29,10 @@
   margin-bottom: 0;
 }
 
+.news-scroll strong {
+  color: #2b2b2b;
+}
+
 .section-link {
   margin: -6px 0 18px;
 }
@@ -148,6 +152,18 @@
     display: block;
     top: 0;
     margin-top: 6px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .news-scroll {
+    border-color: #484d5d;
+    background: #2a2d37;
+    color: #e3e6ee;
+  }
+
+  .news-scroll strong {
+    color: #f2f4f8;
   }
 }
 
